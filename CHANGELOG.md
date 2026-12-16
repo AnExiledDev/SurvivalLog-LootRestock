@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.6
+
+- Made for Survival Log 1.2.24311.
+
 ## 0.2.5
 
 - Fixed: on a low Exploration Resources level, a container could be restocked with nothing and still look full. It now stays opened until a restock puts something in it.

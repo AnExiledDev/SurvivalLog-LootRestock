@@ -20,7 +20,7 @@ Loot Restock keeps a few numbers in your save (for each location: when its timer
 
 ## Requirements
 
-- Survival Log 1.1.21671. A game update can break it until the mod is updated.
+- Survival Log 1.2.24311. A game update can break it until the mod is updated.
 - The [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12), the BepInEx 6 (IL2CPP) build for the game.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.19.0 or newer. Loot Restock does not load without it. It applies settings changed on the Mod Manager's Mods screen without restarting the game, and lets each world keep its own General settings.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.

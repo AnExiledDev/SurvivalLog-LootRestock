@@ -319,7 +319,7 @@ internal static class RestockHooks
             {
                 var count = Math.Min(left, limit);
 
-                if (!manager.TryAddItemToBag(furniture.InstanceId, item.ItemId, count, hour, 24 * config.Life, 0, 1f, null, 0, null, null, 0, 0, false, false, false, false, 0)) break;
+                if (!manager.TryAddItemToBag(furniture.InstanceId, item.ItemId, count, hour, 24 * config.Life, 0, 1f, null, 0, null, null, 0, 0, false, false, false, false, 0, 0, false)) break;
 
                 added += count;
                 left -= count;

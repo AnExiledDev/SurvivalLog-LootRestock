@@ -23,6 +23,15 @@ public class LootGroupTests
     }
 
     [Fact]
+    public void The_veterans_own_loot_group_counts_for_him_and_nobody_else()
+    {
+        // The Veteran is survivor 4, and AgentManager.HasLootGroupForPlayer reads LootRandomGroupId_P4 for him.
+        Assert.True(OwnLootGroup.Has(shared: 0, p1: 0, p2: 0, p3: 0, p4: 4104, character: 4));
+        Assert.False(OwnLootGroup.Has(shared: 0, p1: 0, p2: 0, p3: 0, p4: 4104, character: 3));
+        Assert.False(OwnLootGroup.Has(shared: 0, p1: 0, p2: 0, p3: 0, p4: 4104, character: 5));
+    }
+
+    [Fact]
     public void Furniture_with_no_loot_group_gets_no_random_loot()
     {
         // When you play as the cat, the game's group pick gives every furniture the same group. The game still fills only

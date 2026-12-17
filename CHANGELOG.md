@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.8
+
+- Made for Survival Log 1.2.24330.
+- Fixed: when new loot stacked onto an item already in a container, the container still counted as searched and got more loot at every restock.
+
 ## 0.2.7
 
 - Made for Survival Log 1.2.24330.

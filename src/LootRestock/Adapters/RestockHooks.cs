@@ -256,11 +256,10 @@ internal static class RestockHooks
 
             if (plan.Random)
             {
-                var before = ItemCount(here, container.Furniture);
-
-                FurnitureLootTools.FillRandomLoot(container.Furniture, container.Group, container.Count, false, null, discoverLv, 0);
-
-                if (FixedRefill.GotRandomLoot(before, ItemCount(here, container.Furniture)))
+                // FillRandomLoot returns how many items it put in. Counting stacks before and after misses loot that
+                // lands on a stack already there. On a low Exploration Resources level the roll can give no copies, and
+                // a container that got nothing stays opened, or it would look full while it is empty.
+                if (FurnitureLootTools.FillRandomLoot(container.Furniture, container.Group, container.Count, false, null, discoverLv, 0) > 0)
                 {
                     // Marked unopened right away, so an error further on cannot make the next arrival fill it a second time.
                     container.Furniture.HasSearched = false;
@@ -295,8 +294,6 @@ internal static class RestockHooks
 
         return (refilled, opened.Count - refilled);
     }
-
-    private static int ItemCount(Here here, Furniture furniture) => here.World._ItemManager?.GetItemDataList(furniture.InstanceId)?.Count ?? 0;
 
     /// <summary>
     /// Puts fixed items into a container the way the game's map layout fill does: in stacks no bigger than the

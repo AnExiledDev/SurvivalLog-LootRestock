@@ -15,7 +15,7 @@ namespace LootRestock;
 public sealed class Plugin : BasePlugin
 {
     private const string Guid = "com.dev.survivallog.lootrestock";
-    private const string Version = "0.2.6";
+    private const string Version = "0.2.7";
     private const string ToolkitGuid = "com.dev.survivallog.exiledtoolkit";
 
     /// <summary>Each world may keep its own value of a General setting (Exiled's Toolkit). The day ranges are text, so they stay global.</summary>
@@ -46,8 +46,8 @@ public sealed class Plugin : BasePlugin
             $"How many days the {l.English} waits after you explore it before its containers restock. Write a range such as 3-5 to get a random number of days from it each time, or write one number. A change also applies to a timer that is already counting.\n" +
             $"探索{l.Chinese}之后，过多少天柜子会补货。可以写一个范围，比如 3-5，每次在范围内随机取一个天数，也可以只写一个数字。修改也会用于已经在倒计时的地点。"));
         var other = Config.Bind("Days", "OtherLocations", Locations.OtherDefault.ToString(),
-            "How many days an exploration location that isn't listed here waits after you explore it before it restocks. This covers any new location a game update adds. Write a range such as 3-5, or one number. A change also applies to a timer that is already counting.\n" +
-            "这里没有列出的探索地点（比如游戏更新新增的地点），探索之后过多少天补货。可以写一个范围，比如 3-5，也可以只写一个数字。修改也会用于已经在倒计时的地点。");
+            "How many days an exploration location that isn't listed here waits after you explore it before it restocks. This covers the Suburban Equipment Base and any new location a game update adds. Write a range such as 3-5, or one number. A change also applies to a timer that is already counting.\n" +
+            "这里没有列出的探索地点（城郊装备基地，以及游戏更新新增的地点），探索之后过多少天补货。可以写一个范围，比如 3-5，也可以只写一个数字。修改也会用于已经在倒计时的地点。");
 
         Log.LogInfo($"===== Loot Restock {Version} started");
         RestockHooks.Apply(new PatchKit(new Harmony(Guid), Write), Log);

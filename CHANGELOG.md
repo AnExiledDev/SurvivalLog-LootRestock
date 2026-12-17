@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.7
+
+- Made for Survival Log 1.2.24330.
+- The Suburban Equipment Base restocks on the OtherLocations setting. The docs and the log now name it.
+- When you play as the cat, restocking no longer puts random loot in containers the game leaves without it.
+
 ## 0.2.6
 
 - Made for Survival Log 1.2.24311.

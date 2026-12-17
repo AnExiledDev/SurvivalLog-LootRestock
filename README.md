@@ -14,13 +14,13 @@ In Survival Log, each location is stocked once, and survival point cards add mor
 - **Set items come back by chance**: some containers hold the same items every time, like most of the Tech Company. They get their items back by chance, and you set both the chance a container refills and the chance each item comes back. A container with both set items and random loot gets only random loot. Keys, notes, story items and other one-time items never come back. A container that gets nothing back stays searched, and it doesn't count toward exploring the location again.
 - **Test buttons**: with Cheat Menu installed, its Mod tests tab has buttons to show where this location's timer stands, list every location, restock this location right away, make its restock due today, or reset every timer.
 
-A location restocks when you arrive there or move between its floors. Restocked containers show as unsearched again. Only the post-disaster exploration locations restock: Hardware Store, Deserted Supermarket, Abandoned School, Abandoned Hospital and Tech Company. Your home, camps and pre-disaster locations are not affected.
+A location restocks when you arrive there or move between its floors. Restocked containers show as unsearched again. Only the post-disaster exploration locations restock: Hardware Store, Deserted Supermarket, Abandoned School, Abandoned Hospital, Tech Company and Suburban Equipment Base. Your home, camps and pre-disaster locations are not affected.
 
 Loot Restock keeps a few numbers in your save (for each location: when its timer started, your last visit, its last restock, and how many containers that restock left empty). It does not edit game files. You can remove it at any time, and any loot it already added stays.
 
 ## Requirements
 
-- Survival Log 1.2.24311. A game update can break it until the mod is updated.
+- Survival Log 1.2.24330. A game update can break it until the mod is updated.
 - The [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12), the BepInEx 6 (IL2CPP) build for the game.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.19.0 or newer. Loot Restock does not load without it. It applies settings changed on the Mod Manager's Mods screen without restarting the game, and lets each world keep its own General settings.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.
@@ -45,7 +45,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.lootrestock.cfg`, created t
 
 Built against BepInEx `6.0.0-be.788`.
 
-Check `BepInEx\LogOutput.log` for `===== Loot Restock 0.2.5 started`, followed by `hooked the location loot refresh` and `hooked the save load`. A line starting with `could not hook` means part of the mod doesn't work on this game version, and the line says what stops working. The `settings:` line shows the settings the mod read, at start and after each change. When a save loads, the log lists every post-disaster location: how many of its containers are opened, its restock day or how many more you need to open to start its timer, and when it last restocked. A location you have never visited shows as `not visited yet`. Each time you arrive at a location, the log adds a line for it.
+Check `BepInEx\LogOutput.log` for `===== Loot Restock 0.2.7 started`, followed by `hooked the location loot refresh` and `hooked the save load`. A line starting with `could not hook` means part of the mod doesn't work on this game version, and the line says what stops working. The `settings:` line shows the settings the mod read, at start and after each change. When a save loads, the log lists every post-disaster location: how many of its containers are opened, its restock day or how many more you need to open to start its timer, and when it last restocked. A location you have never visited shows as `not visited yet`. Each time you arrive at a location, the log adds a line for it.
 
 ## Known issues
 

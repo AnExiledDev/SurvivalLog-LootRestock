@@ -51,6 +51,36 @@ public static class Locations
 
     /// <summary>For an exploration location a later game update adds.</summary>
     public static readonly DayRange OtherDefault = new(5, 8);
+
+    /// <summary>
+    /// Locations a game update added. They use the OtherLocations range, which players may already have set for them,
+    /// and are named here only for the log.
+    /// </summary>
+    private static readonly IReadOnlyDictionary<int, string> Added = new Dictionary<int, string>
+    {
+        [1006] = "Suburban Equipment Base",
+    };
+
+    public static string NameOf(int mapId) =>
+        Known.FirstOrDefault(l => l.MapId == mapId)?.English ?? (Added.TryGetValue(mapId, out var name) ? name : $"location {mapId}");
+}
+
+/// <summary>
+/// Whether the game fills a furniture with random loot for this character: it has a loot group of its own, shared or
+/// for this character (AgentManager.HasLootGroupForPlayer). FurnitureLootManager.PickLootGroup alone is not enough, since
+/// when you play as the cat it gives every furniture the same group (GameKey.IsCatEpisodeRun).
+/// </summary>
+public static class OwnLootGroup
+{
+    public static bool Has(int shared, int p1, int p2, int p3, int p4, int character) =>
+        shared > 0 || character switch
+        {
+            1 => p1 > 0,
+            2 => p2 > 0,
+            3 => p3 > 0,
+            4 => p4 > 0,
+            _ => false,
+        };
 }
 
 /// <summary>

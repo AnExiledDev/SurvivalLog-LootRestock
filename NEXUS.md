@@ -15,7 +15,7 @@ Each location in Survival Log is stocked once, and survival point cards add more
 [*][b]Same loot as the game[/b]: a restock rolls from the same loot table the game uses for that container and your character, at the location's current discovery level from survival point cards.[/*]
 [*][b]Set items come back by chance[/b]: some containers hold the same items every time, like most of the Tech Company. They get their items back by chance, and you set both the chance a container refills and the chance each item comes back. A container with both set items and random loot gets only random loot. Keys, notes, story items and other one-time items never come back. A container that gets nothing back stays searched, and it doesn't count toward exploring the location again.[/*]
 [/list]
-A location restocks when you arrive there or move between its floors. Restocked containers show as unsearched again. Only the post-disaster exploration locations restock: Hardware Store, Deserted Supermarket, Abandoned School, Abandoned Hospital and Tech Company. Your home, camps and pre-disaster locations are not affected.
+A location restocks when you arrive there or move between its floors. Restocked containers show as unsearched again. Only the post-disaster exploration locations restock: Hardware Store, Deserted Supermarket, Abandoned School, Abandoned Hospital, Tech Company and Suburban Equipment Base. Your home, camps and pre-disaster locations are not affected.
 
 Loot Restock keeps a few numbers in your save (for each location: when its timer started, your last visit, its last restock, and how many containers that restock left empty). It does not edit game files. You can remove it at any time, and any loot it already added stays.
 
@@ -29,7 +29,7 @@ A location you had already half searched before installing the mod starts its ti
 
 [size=5]Requirements[/size]
 [list]
-[*]Survival Log 1.2.24311. A game update can break it until the mod is updated.[/*]
+[*]Survival Log 1.2.24330. A game update can break it until the mod is updated.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]. Install it first.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.19.0 or newer. Loot Restock does not load without it. It applies settings changed on the Mod Manager's Mods screen without restarting the game, and lets each world keep its own General settings.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.[/*]
@@ -71,7 +71,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-LootResto
 [*][b]和游戏一样的物资[/b]：补货用的是游戏给这个柜子和你的角色用的同一张物资表，按这个地点当前的发现等级（来自生存点卡牌）刷新。[/*]
 [*][b]固定物品按几率补回[/b]：有些柜子每次都放同样的物品，科技公司大多如此。这些柜子会按几率补回物品，一个柜子能不能补回、每件物品能不能回来，这两个几率都由你设置。既有固定物品又有随机物资的柜子，只补随机物资。钥匙、笔记、剧情物品等一次性物品不会回来。什么都没补回的柜子仍算已搜索，再次探索这个地点时不算在内。[/*]
 [/list]
-补货在你到达地点或在地点里换楼层时发生。补过货的柜子会重新显示为未搜索。只有灾后探索地点会补货：社区检修小屋、残破超市、废弃学校、废弃医院和科技公司。家、营地和灾前地点不受影响。
+补货在你到达地点或在地点里换楼层时发生。补过货的柜子会重新显示为未搜索。只有灾后探索地点会补货：社区检修小屋、残破超市、废弃学校、废弃医院、科技公司和城郊装备基地。家、营地和灾前地点不受影响。
 
 Loot Restock 会在存档里记下几个数字（每个地点的计时开始日、你上次到访、上次补货，以及那次补货有几个柜子没补回东西）。不会修改游戏文件，随时可以移除，已经补进去的物资会留下。
 
@@ -84,7 +84,7 @@ Loot Restock 会在存档里记下几个数字（每个地点的计时开始日�
 
 [size=5]前置要求[/size]
 [list]
-[*]Survival Log 1.2.24311。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
+[*]Survival Log 1.2.24330。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]，请先安装。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.19.0 或更新版本。没有它本模组不会加载。它让在 Mod Manager 的「模组」界面修改的设置无需重启游戏即可生效，还让每个存档可以有自己的 General 设置。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里它的「模组」界面修改每项设置，并看到每项的说明，不用打开配置文件。[/*]

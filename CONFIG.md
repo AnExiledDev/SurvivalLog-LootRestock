@@ -22,6 +22,6 @@ Each setting is how many days a location waits after you explore it before its c
 | `AbandonedSchool` | `5-8` | Abandoned School |
 | `AbandonedHospital` | `5-8` | Abandoned Hospital |
 | `TechCompany` | `6-9` | Tech Company |
-| `OtherLocations` | `5-8` | Any exploration location not listed above, such as one a game update adds |
+| `OtherLocations` | `5-8` | Suburban Equipment Base, and any exploration location a later game update adds |
 
 A change also applies to a location whose timer is already counting.

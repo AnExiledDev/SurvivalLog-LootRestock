@@ -241,7 +241,7 @@ internal static class RestockHooks
         if (GameCounter.GetCounter(OldDueKey(mapId)) != 0) GameCounter.SetCounter(OldDueKey(mapId), 0);
     }
 
-    internal static string NameOf(int mapId) => Locations.Known.FirstOrDefault(l => l.MapId == mapId)?.English ?? $"location {mapId}";
+    internal static string NameOf(int mapId) => Locations.NameOf(mapId);
 
     /// <summary>Refills the opened containers. Returns how many got something and how many stay opened because they got nothing.</summary>
     private static (int Refilled, int Unrefilled) Restock(Here here, List<Container> opened)
@@ -431,7 +431,8 @@ internal static class RestockHooks
             if (_here.Configs.Get_Config_Furniture(configId) is not { } config) return null;
             if (config.FurnitureFunc?.Contains(NoWaveFunc) == true) return null;
 
-            var group = FurnitureLootManager.PickLootGroup(config, _here.Character);
+            var own = OwnLootGroup.Has(config.LootRandomGroupId, config.LootRandomGroupId_P1, config.LootRandomGroupId_P2, config.LootRandomGroupId_P3, config.LootRandomGroupId_P4, _here.Character);
+            var group = own ? FurnitureLootManager.PickLootGroup(config, _here.Character) : 0;
             var items = _entries.TryGetValue(configId, out var entry) ? FixedItems(entry) : new List<ItemStack>();
 
             return group > 0 || items.Count > 0 ? new Kind(group, config.LootRandomCount, items) : null;

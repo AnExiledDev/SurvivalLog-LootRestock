@@ -4,6 +4,8 @@ using System.Linq;
 
 namespace LootRestock.Core;
 
+// text-rules: the location names here go only into the config descriptions Plugin binds, which keep both languages.
+
 /// <summary>A number of in-game days, from Min to Max, both included.</summary>
 public readonly record struct DayRange(int Min, int Max)
 {

@@ -1,0 +1,69 @@
+{
+  "format": 1,
+  "language": "fr-FR",
+  "name": "Français",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "LootRestock.about.Name": {
+      "en": "Loot Restock",
+      "zh": "物资补货",
+      "text": "Loot Restock"
+    },
+    "LootRestock.about.Description": {
+      "en": "The containers you opened at exploration locations get fresh loot a few days after you explore them, and you set how many days for each location. A place only restocks again after you explore it again, so loot never piles up.",
+      "zh": "灾后探索地点里你打开过的柜子，会在你探索几天后补上新物资，每个地点的天数由你设置。补货之后要再次探索才会再补，所以物资不会越堆越多。",
+      "text": "Les conteneurs que vous avez ouverts dans les lieux d'exploration se remplissent à nouveau quelques jours après votre passage. Vous réglez le nombre de jours pour chaque lieu. Il faut explorer un lieu à nouveau pour qu'il se réapprovisionne encore, donc le butin ne s'accumule jamais."
+    },
+    "LootRestock.config.Days.HardwareStore": {
+      "en": "How many days the Hardware Store waits after you explore it before its containers restock. Write a range such as 3-5 to get a random number of days from it each time, or write one number. A change also applies to a timer that is already counting.",
+      "zh": "探索社区检修小屋之后，过多少天柜子会补货。可以写一个范围，比如 3-5，每次在范围内随机取一个天数，也可以只写一个数字。修改也会用于已经在倒计时的地点。",
+      "text": "Nombre de jours entre votre exploration de la Quincaillerie et le réassort de ses conteneurs. Écrivez une plage comme 3-5 pour que le nombre de jours y soit tiré au hasard à chaque fois, ou écrivez un seul nombre. Un changement s'applique aussi à un compte à rebours déjà en cours."
+    },
+    "LootRestock.config.Days.DesertedSupermarket": {
+      "en": "How many days the Deserted Supermarket waits after you explore it before its containers restock. Write a range such as 3-5 to get a random number of days from it each time, or write one number. A change also applies to a timer that is already counting.",
+      "zh": "探索残破超市之后，过多少天柜子会补货。可以写一个范围，比如 3-5，每次在范围内随机取一个天数，也可以只写一个数字。修改也会用于已经在倒计时的地点。",
+      "text": "Nombre de jours entre votre exploration du Supermarché désert et le réassort de ses conteneurs. Écrivez une plage comme 3-5 pour que le nombre de jours y soit tiré au hasard à chaque fois, ou écrivez un seul nombre. Un changement s'applique aussi à un compte à rebours déjà en cours."
+    },
+    "LootRestock.config.Days.AbandonedSchool": {
+      "en": "How many days the Abandoned School waits after you explore it before its containers restock. Write a range such as 3-5 to get a random number of days from it each time, or write one number. A change also applies to a timer that is already counting.",
+      "zh": "探索废弃学校之后，过多少天柜子会补货。可以写一个范围，比如 3-5，每次在范围内随机取一个天数，也可以只写一个数字。修改也会用于已经在倒计时的地点。",
+      "text": "Nombre de jours entre votre exploration de l'École abandonnée et le réassort de ses conteneurs. Écrivez une plage comme 3-5 pour que le nombre de jours y soit tiré au hasard à chaque fois, ou écrivez un seul nombre. Un changement s'applique aussi à un compte à rebours déjà en cours."
+    },
+    "LootRestock.config.Days.AbandonedHospital": {
+      "en": "How many days the Abandoned Hospital waits after you explore it before its containers restock. Write a range such as 3-5 to get a random number of days from it each time, or write one number. A change also applies to a timer that is already counting.",
+      "zh": "探索废弃医院之后，过多少天柜子会补货。可以写一个范围，比如 3-5，每次在范围内随机取一个天数，也可以只写一个数字。修改也会用于已经在倒计时的地点。",
+      "text": "Nombre de jours entre votre exploration de l'Hôpital abandonné et le réassort de ses conteneurs. Écrivez une plage comme 3-5 pour que le nombre de jours y soit tiré au hasard à chaque fois, ou écrivez un seul nombre. Un changement s'applique aussi à un compte à rebours déjà en cours."
+    },
+    "LootRestock.config.Days.TechCompany": {
+      "en": "How many days the Tech Company waits after you explore it before its containers restock. Write a range such as 3-5 to get a random number of days from it each time, or write one number. A change also applies to a timer that is already counting.",
+      "zh": "探索科技公司之后，过多少天柜子会补货。可以写一个范围，比如 3-5，每次在范围内随机取一个天数，也可以只写一个数字。修改也会用于已经在倒计时的地点。",
+      "text": "Nombre de jours entre votre exploration de l'Entreprise tech et le réassort de ses conteneurs. Écrivez une plage comme 3-5 pour que le nombre de jours y soit tiré au hasard à chaque fois, ou écrivez un seul nombre. Un changement s'applique aussi à un compte à rebours déjà en cours."
+    },
+    "LootRestock.config.Days.OtherLocations": {
+      "en": "How many days an exploration location that isn't listed here waits after you explore it before it restocks. This covers the Suburban Equipment Base and any new location a game update adds. Write a range such as 3-5, or one number. A change also applies to a timer that is already counting.",
+      "zh": "这里没有列出的探索地点（城郊装备基地，以及游戏更新新增的地点），探索之后过多少天补货。可以写一个范围，比如 3-5，也可以只写一个数字。修改也会用于已经在倒计时的地点。",
+      "text": "Nombre de jours entre votre exploration d'un lieu absent de cette liste et son réassort. Cela concerne la Base d'équipement de banlieue et tout nouveau lieu ajouté par une mise à jour du jeu. Écrivez une plage comme 3-5, ou un seul nombre. Un changement s'applique aussi à un compte à rebours déjà en cours."
+    },
+    "LootRestock.config.General.Enabled": {
+      "en": "When true, post-disaster exploration locations restock the containers you opened, a few days after you explored them. When false, nothing restocks.",
+      "zh": "设为 true 时，灾后的探索地点会在你探索过几天后，给你打开过的柜子补充新物资。设为 false 时，不会补货。",
+      "text": "Sur true, les conteneurs que vous avez ouverts dans les lieux d'exploration d'après la catastrophe se réapprovisionnent quelques jours après votre exploration. Sur false, rien ne se réapprovisionne."
+    },
+    "LootRestock.config.General.ExploredShare": {
+      "en": "How many of a location's containers you must open before it counts as explored and its restock timer starts. 0.5 means half. After a restock, a location only restocks again once you explore it again, so loot doesn't pile up in places you skip.",
+      "zh": "一个地点要打开多少比例的柜子才算探索过，并开始补货倒计时。0.5 表示一半。补货之后，要再次探索这个地点才会再补，所以你不去的地方不会越堆越多。",
+      "text": "Part des conteneurs d'un lieu que vous devez ouvrir pour qu'il compte comme exploré et que le compte à rebours du réassort démarre. 0.5 correspond à la moitié. Après un réassort, il faut explorer le lieu à nouveau pour qu'il se réapprovisionne encore, donc le butin ne s'accumule pas là où vous n'allez pas."
+    },
+    "LootRestock.config.General.FixedContainerPercent": {
+      "en": "Some containers always hold the same items, placed there by the game instead of picked at random. Most of the Tech Company is like this. When a location restocks, each of these you opened has this percent chance to get any of its items back. 0 means they never refill, 100 means they always do.",
+      "zh": "有些柜子里的物品是游戏固定摆放的，不是随机生成的，科技公司大多如此。地点补货时，你打开过的这类柜子各有这个百分比的几率重新放回物品。设为 0 则不会补回，设为 100 则每次都会补回。",
+      "text": "Certains conteneurs contiennent toujours les mêmes objets, placés là par le jeu au lieu d'être tirés au hasard. C'est le cas de la plupart de ceux de l'Entreprise tech. Au réassort d'un lieu, chacun de ces conteneurs que vous avez ouverts a ce pourcentage de chances de retrouver des objets. 0 : ils ne se remplissent plus jamais, 100 : ils se remplissent toujours."
+    },
+    "LootRestock.config.General.FixedItemPercent": {
+      "en": "When a container that always holds the same items gets them back at a restock, this is the percent chance each single item comes back, so a refill is often smaller than the first fill. Keys, notes, story items and other one-time items never come back.",
+      "zh": "物品固定摆放的柜子在补货时放回物品，每一件物品各有这个百分比的几率回来，所以补回的通常比第一次少。钥匙、笔记、剧情物品等一次性物品不会回来。",
+      "text": "Quand un conteneur qui contient toujours les mêmes objets se remplit lors d'un réassort, c'est le pourcentage de chances que chaque objet revienne. Il y en a donc souvent moins que la première fois. Les clés, les notes, les objets d'histoire et les autres objets uniques ne reviennent jamais."
+    }
+  }
+}

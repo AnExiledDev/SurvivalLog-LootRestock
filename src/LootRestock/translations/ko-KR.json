@@ -1,0 +1,69 @@
+{
+  "format": 1,
+  "language": "ko-KR",
+  "name": "한국어",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "LootRestock.about.Name": {
+      "en": "Loot Restock",
+      "zh": "物资补货",
+      "text": "Loot Restock"
+    },
+    "LootRestock.about.Description": {
+      "en": "The containers you opened at exploration locations get fresh loot a few days after you explore them, and you set how many days for each location. A place only restocks again after you explore it again, so loot never piles up.",
+      "zh": "灾后探索地点里你打开过的柜子，会在你探索几天后补上新物资，每个地点的天数由你设置。补货之后要再次探索才会再补，所以物资不会越堆越多。",
+      "text": "탐색 장소에서 열었던 보관함에 탐색하고 며칠 뒤 새 물자가 채워집니다. 며칠이 걸릴지는 장소마다 정할 수 있습니다. 다시 탐색해야만 또 재입고되므로 물자가 끝없이 쌓이지 않습니다."
+    },
+    "LootRestock.config.Days.HardwareStore": {
+      "en": "How many days the Hardware Store waits after you explore it before its containers restock. Write a range such as 3-5 to get a random number of days from it each time, or write one number. A change also applies to a timer that is already counting.",
+      "zh": "探索社区检修小屋之后，过多少天柜子会补货。可以写一个范围，比如 3-5，每次在范围内随机取一个天数，也可以只写一个数字。修改也会用于已经在倒计时的地点。",
+      "text": "철물점의 보관함이 탐색 후 재입고될 때까지 걸리는 일수입니다. 3-5 같은 범위를 적으면 매번 그 안에서 무작위로 일수가 정해지고, 숫자 하나만 적어도 됩니다. 이미 진행 중인 타이머에도 변경 사항이 적용됩니다."
+    },
+    "LootRestock.config.Days.DesertedSupermarket": {
+      "en": "How many days the Deserted Supermarket waits after you explore it before its containers restock. Write a range such as 3-5 to get a random number of days from it each time, or write one number. A change also applies to a timer that is already counting.",
+      "zh": "探索残破超市之后，过多少天柜子会补货。可以写一个范围，比如 3-5，每次在范围内随机取一个天数，也可以只写一个数字。修改也会用于已经在倒计时的地点。",
+      "text": "텅 빈 슈퍼마켓의 보관함이 탐색 후 재입고될 때까지 걸리는 일수입니다. 3-5 같은 범위를 적으면 매번 그 안에서 무작위로 일수가 정해지고, 숫자 하나만 적어도 됩니다. 이미 진행 중인 타이머에도 변경 사항이 적용됩니다."
+    },
+    "LootRestock.config.Days.AbandonedSchool": {
+      "en": "How many days the Abandoned School waits after you explore it before its containers restock. Write a range such as 3-5 to get a random number of days from it each time, or write one number. A change also applies to a timer that is already counting.",
+      "zh": "探索废弃学校之后，过多少天柜子会补货。可以写一个范围，比如 3-5，每次在范围内随机取一个天数，也可以只写一个数字。修改也会用于已经在倒计时的地点。",
+      "text": "버려진 학교의 보관함이 탐색 후 재입고될 때까지 걸리는 일수입니다. 3-5 같은 범위를 적으면 매번 그 안에서 무작위로 일수가 정해지고, 숫자 하나만 적어도 됩니다. 이미 진행 중인 타이머에도 변경 사항이 적용됩니다."
+    },
+    "LootRestock.config.Days.AbandonedHospital": {
+      "en": "How many days the Abandoned Hospital waits after you explore it before its containers restock. Write a range such as 3-5 to get a random number of days from it each time, or write one number. A change also applies to a timer that is already counting.",
+      "zh": "探索废弃医院之后，过多少天柜子会补货。可以写一个范围，比如 3-5，每次在范围内随机取一个天数，也可以只写一个数字。修改也会用于已经在倒计时的地点。",
+      "text": "버려진 병원의 보관함이 탐색 후 재입고될 때까지 걸리는 일수입니다. 3-5 같은 범위를 적으면 매번 그 안에서 무작위로 일수가 정해지고, 숫자 하나만 적어도 됩니다. 이미 진행 중인 타이머에도 변경 사항이 적용됩니다."
+    },
+    "LootRestock.config.Days.TechCompany": {
+      "en": "How many days the Tech Company waits after you explore it before its containers restock. Write a range such as 3-5 to get a random number of days from it each time, or write one number. A change also applies to a timer that is already counting.",
+      "zh": "探索科技公司之后，过多少天柜子会补货。可以写一个范围，比如 3-5，每次在范围内随机取一个天数，也可以只写一个数字。修改也会用于已经在倒计时的地点。",
+      "text": "기술 회사의 보관함이 탐색 후 재입고될 때까지 걸리는 일수입니다. 3-5 같은 범위를 적으면 매번 그 안에서 무작위로 일수가 정해지고, 숫자 하나만 적어도 됩니다. 이미 진행 중인 타이머에도 변경 사항이 적용됩니다."
+    },
+    "LootRestock.config.Days.OtherLocations": {
+      "en": "How many days an exploration location that isn't listed here waits after you explore it before it restocks. This covers the Suburban Equipment Base and any new location a game update adds. Write a range such as 3-5, or one number. A change also applies to a timer that is already counting.",
+      "zh": "这里没有列出的探索地点（城郊装备基地，以及游戏更新新增的地点），探索之后过多少天补货。可以写一个范围，比如 3-5，也可以只写一个数字。修改也会用于已经在倒计时的地点。",
+      "text": "여기에 없는 탐색 장소가 탐색 후 재입고될 때까지 걸리는 일수입니다. 교외 장비 기지와 게임 업데이트로 추가되는 새 장소가 해당됩니다. 3-5 같은 범위나 숫자 하나를 적으세요. 이미 진행 중인 타이머에도 변경 사항이 적용됩니다."
+    },
+    "LootRestock.config.General.Enabled": {
+      "en": "When true, post-disaster exploration locations restock the containers you opened, a few days after you explored them. When false, nothing restocks.",
+      "zh": "设为 true 时，灾后的探索地点会在你探索过几天后，给你打开过的柜子补充新物资。设为 false 时，不会补货。",
+      "text": "true이면 재난 이후의 탐색 장소에서 열었던 보관함이 탐색하고 며칠 뒤 재입고됩니다. false이면 아무것도 재입고되지 않습니다."
+    },
+    "LootRestock.config.General.ExploredShare": {
+      "en": "How many of a location's containers you must open before it counts as explored and its restock timer starts. 0.5 means half. After a restock, a location only restocks again once you explore it again, so loot doesn't pile up in places you skip.",
+      "zh": "一个地点要打开多少比例的柜子才算探索过，并开始补货倒计时。0.5 表示一半。补货之后，要再次探索这个地点才会再补，所以你不去的地方不会越堆越多。",
+      "text": "한 장소의 보관함을 얼마나 열어야 탐색한 것으로 치고 재입고 타이머가 시작되는지 정합니다. 0.5는 절반입니다. 재입고된 장소는 다시 탐색해야만 또 재입고되므로, 가지 않는 곳에 물자가 쌓이지 않습니다."
+    },
+    "LootRestock.config.General.FixedContainerPercent": {
+      "en": "Some containers always hold the same items, placed there by the game instead of picked at random. Most of the Tech Company is like this. When a location restocks, each of these you opened has this percent chance to get any of its items back. 0 means they never refill, 100 means they always do.",
+      "zh": "有些柜子里的物品是游戏固定摆放的，不是随机生成的，科技公司大多如此。地点补货时，你打开过的这类柜子各有这个百分比的几率重新放回物品。设为 0 则不会补回，设为 100 则每次都会补回。",
+      "text": "일부 보관함에는 무작위로 뽑힌 아이템이 아니라 게임이 정해 둔 같은 아이템이 항상 들어 있습니다. 기술 회사의 보관함은 대부분 이렇습니다. 장소가 재입고될 때, 열었던 이런 보관함마다 이 확률(%)로 아이템이 다시 들어옵니다. 0이면 다시 채워지지 않고, 100이면 항상 채워집니다."
+    },
+    "LootRestock.config.General.FixedItemPercent": {
+      "en": "When a container that always holds the same items gets them back at a restock, this is the percent chance each single item comes back, so a refill is often smaller than the first fill. Keys, notes, story items and other one-time items never come back.",
+      "zh": "物品固定摆放的柜子在补货时放回物品，每一件物品各有这个百分比的几率回来，所以补回的通常比第一次少。钥匙、笔记、剧情物品等一次性物品不会回来。",
+      "text": "항상 같은 아이템이 들어 있는 보관함이 재입고로 다시 채워질 때, 아이템 하나하나가 돌아올 확률(%)입니다. 그래서 다시 채워지는 양은 처음보다 적을 때가 많습니다. 열쇠, 메모, 스토리 아이템 같은 1회성 아이템은 돌아오지 않습니다."
+    }
+  }
+}
